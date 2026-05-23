@@ -1,0 +1,41 @@
+### Build ###
+build/
+out/
+*.class
+*.jar
+*.war
+
+### Gradle ###
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+
+### IDE ###
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.eclipse
+.project
+.classpath
+.settings/
+
+### Secrets / local config ###
+application-local.yaml
+application-local.yml
+.env
+*.env
+local.properties
+
+### Claude Code ###
+.claude/settings.local.json
+
+### macOS ###
+.DS_Store
+.AppleDouble
+.LSOverride
+
+### Logs ###
+*.log
+logs/

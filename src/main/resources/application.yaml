@@ -1,0 +1,2 @@
+spring.profiles.active: mem
+server.port: 8081

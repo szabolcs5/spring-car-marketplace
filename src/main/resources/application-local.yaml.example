@@ -1,0 +1,10 @@
+# Copy this file to application-local.yaml (gitignored) and fill in real values.
+# For jdbc/jpa profiles set the DB password:
+#
+#   DB_PASSWORD=your_password_here ./gradlew bootRun --args='--spring.profiles.active=jpa'
+#
+# Or export as environment variable:
+#   export DB_PASSWORD=your_password_here
+
+dbPass: CHANGE_ME
+spring.datasource.password: CHANGE_ME

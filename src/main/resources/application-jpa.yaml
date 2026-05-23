@@ -1,0 +1,7 @@
+spring.jpa.show-sql: true
+spring.jpa.hibernate.ddl-auto: update
+spring.datasource:
+  driver_class_name: com.mysql.jdbc.Driver
+  username: ${DB_USER:cars_app}
+  password: ${DB_PASSWORD}
+  url: jdbc:mysql://localhost:3306/idde_car
